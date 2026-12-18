@@ -1,16 +1,85 @@
-# React + Vite
+# Wordle Game — React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+Wordle Game is an interactive word-guessing game built with React. The player answers a randomly selected riddle by guessing a five-letter word within six attempts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a React version of my original HTML and JavaScript game.
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[Play Wordle Game]. 
 
-## Expanding the ESLint configuration
+## Game Rules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Guess a five-letter word.
+- You have six attempts.
+- Purple [a] — correct letter in the correct position.
+- Orange (a) — correct letter in the wrong position.
+- Gray a — letter is not in the secret word.
+
+## Features
+
+- Randomly selected riddles
+- Input validation
+- Remaining attempts counter
+- Color-coded letter feedback
+- Latest guess and guess history
+- Win and lose messages
+- Game duration
+- History of the last three completed games
+- Play Again functionality
+- Responsive design
+
+## Technologies Used
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Lucide React
+- Git and GitHub
+
+## React Concepts
+
+- Functional components
+- Parent and child components
+- Props
+- useState
+- Custom hooks
+- Conditional rendering
+- Event handling
+- Controlled inputs
+
+## How to Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/aksanaantaniuk888-bit/React-Game.git
+```
+
+2. Open the project folder:
+
+```bash
+cd React-Game/react-game
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in the terminal in your browser.
+
+## Author
+
+Aksana Antaniuk
