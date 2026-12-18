@@ -112,3 +112,42 @@
   outline: 2px solid var(--blue);
   outline-offset: 2px;
 }
+
+/* Game buttons */
+
+.game-button {
+  width: 160px;
+  height: 48px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-button {
+  background: linear-gradient(135deg, #c45500, #ad4300);
+}
+
+.play-again-button {
+  background: linear-gradient(135deg, var(--purple), var(--blue));
+  margin: 15px auto;
+}
+
+.game-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Game message */
+
+.game-message {
+  background-color: #fff0dd;
+  color: #a64700;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
