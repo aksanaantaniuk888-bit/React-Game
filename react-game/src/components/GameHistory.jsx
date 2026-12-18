@@ -1,7 +1,11 @@
+import { ChartNoAxesColumnIncreasing } from 'lucide-react'
 function GameHistory(props) {
     return (
         <div className="game-history">
-            <h2>Game History</h2>
+            <h2>
+                <ChartNoAxesColumnIncreasing size={22} aria-hidden="true" />
+                Game History
+            </h2>
 
             {props.gameHistory.map((game, index) => (
                 <div key={index} className="game-history-row">

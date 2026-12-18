@@ -1,7 +1,11 @@
+import { List } from 'lucide-react'
 function GuessHistory(props) {
     return (
         <div className="guess-history">
-            <h2>Guess History</h2>
+            <h2>
+                <List size={22} aria-hidden="true" />
+                Guess History
+            </h2>
 
             {props.guessHistory.map((guess, index) => (
                 <p key={index} className="guess-row">
