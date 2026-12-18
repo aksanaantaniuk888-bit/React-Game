@@ -85,3 +85,30 @@
   border-radius: 15px;
   margin-bottom: 15px;
 }
+
+/* Guess form and input */
+
+.guess-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.guess-input {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px 15px;
+  border: 2px solid var(--purple);
+  border-radius: 12px;
+  background-color: white;
+  color: var(--text-color);
+  font-size: 18px;
+}
+
+.guess-input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
