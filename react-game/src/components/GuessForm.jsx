@@ -16,7 +16,7 @@ function GuessForm(props) {
             <label htmlFor="guess">Enter your guess:</label>
             <input className="guess-input" placeholder="Enter a 5-letter word" type="text" id="guess" required value={guessWord} onChange={(event) => setGuessWord(event.target.value)} disabled={props.gameOver} />
 
-            <button id="submit" type="submit" disabled={props.gameOver}>Submit</button>
+            <button className="game-button submit-button" id="submit" type="submit" disabled={props.gameOver}>Submit</button>
         </form>
     )
 
