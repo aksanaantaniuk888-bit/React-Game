@@ -132,7 +132,8 @@ function App() {
 
 
   return ( // what exactly display 
-    <>
+
+    <main className="game-container">
 
       <h1>Wordle Game</h1>
       <GameInstructions />
@@ -140,12 +141,13 @@ function App() {
       <GuessForm onGuess={handleGuess} gameOver={gameOver} />
       <Message message={message} />
       <Attempts remainingAttempts={remainingAttempts} />
-      <GameDuration gameOver={gameOver} GameDuration={gameDuration} />
+      <GameDuration gameOver={gameOver} gameDuration={gameDuration} />
       <LatestGuess guessHistory={guessHistory} />
       <PlayAgain gameOver={gameOver} onPlayAgain={handlePlayAgain} />
       <GuessHistory guessHistory={guessHistory} />
       <GameHistory gameHistory={gameHistory} />
-    </>
+
+    </main>
   )
 }
 
