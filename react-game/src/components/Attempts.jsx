@@ -1,6 +1,9 @@
 function Attempts(props) {
     return (
-        <p>Attempts remaining: {props.remainingAttempts}</p>
+        <div className="stat-card">
+            <p>Attempts remaining</p>
+            <strong>{props.remainingAttempts}</strong>
+        </div>
     )
 }
 

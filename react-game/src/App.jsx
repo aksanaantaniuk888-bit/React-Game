@@ -143,8 +143,10 @@ function App() {
       <Question question={question} />
       <GuessForm onGuess={handleGuess} gameOver={gameOver} />
       <Message message={message} />
-      <Attempts remainingAttempts={remainingAttempts} />
-      <GameDuration gameOver={gameOver} gameDuration={gameDuration} />
+      <div className="game-stats">
+        <Attempts remainingAttempts={remainingAttempts} />
+        <GameDuration gameOver={gameOver} gameDuration={gameDuration} />
+      </div>
       <LatestGuess guessHistory={guessHistory} />
       <PlayAgain gameOver={gameOver} onPlayAgain={handlePlayAgain} />
       <GuessHistory guessHistory={guessHistory} />

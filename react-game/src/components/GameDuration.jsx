@@ -1,7 +1,12 @@
 function GameDuration(props) {
     return (
         <>
-            {props.gameOver && <p>Game duration: {props.gameDuration} seconds</p>}
+            {props.gameOver && (
+                <div className="stat-card">
+                    <p>Game duration</p>
+                    <strong>{props.gameDuration} sec</strong>
+                </div>
+            )}
         </>
     )
 }
