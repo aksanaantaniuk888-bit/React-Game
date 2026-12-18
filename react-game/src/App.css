@@ -245,3 +245,50 @@
   font-size: 20px;
   margin: 0 5px;
 }
+
+/* Game history */
+
+.game-history {
+  background-color: var(--block-color);
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.game-history h2 {
+  color: var(--dark-purple);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.game-history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: var(--container-color);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.game-history-row strong {
+  color: var(--dark-purple);
+}
+
+.Won {
+  color: var(--purple);
+  background-color: #e4d6fa;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
+
+.Lost {
+  color: #bf5500;
+  background-color: #ffead6;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
