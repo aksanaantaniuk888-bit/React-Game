@@ -18,4 +18,20 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     min-height: 100vh;
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+
+/* Global color palette */
+
+:root {
+    --container-color: #f9f7ff;
+    --block-color: #ede7fa;
+    --question-color: #dfd0f5;
+    --dark-purple: #360d69;
+    --purple: #8034d9;
+    --orange: #ff7900;
+    --blue: #5267da;
+    --text-color: #1d153a;
+    --gray: #686478;
 }
