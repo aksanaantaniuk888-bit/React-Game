@@ -177,3 +177,44 @@
   color: var(--purple);
   font-size: 28px;
 }
+
+
+/* Letter colors */
+
+.correct-letter,
+.R {
+  color: var(--purple);
+  font-weight: bold;
+}
+
+.almost-letter,
+.A {
+  color: #bf5500;
+  font-weight: bold;
+}
+
+.wrong-letter,
+.N {
+  color: var(--gray);
+  font-weight: bold;
+}
+
+/* Latest guess */
+
+.latest-guess {
+  background-color: var(--block-color);
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.latest-guess h3 {
+  color: var(--dark-purple);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.latest-guess span {
+  font-size: 28px;
+  margin: 0 5px;
+}
