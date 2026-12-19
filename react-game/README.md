@@ -8,7 +8,14 @@ This project is a React version of my original HTML and JavaScript game.
 
 ## Live Demo
 
-[Play Wordle Game]. 
+[Play Wordle Game] -> https://aksanaantaniuk888-bit.github.io/React-Game/
+
+
+https://github.com/user-attachments/assets/abff38b0-11cb-4373-a5c2-7e6e617d493a
+
+
+
+
 
 ## Game Rules
 
