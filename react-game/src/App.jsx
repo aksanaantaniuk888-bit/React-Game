@@ -4,7 +4,7 @@
 // 3. return - what display
 // 4. export 
 
-
+import logo from './assets/logo.png'
 import GameInstructions from './components/GameInstructions.jsx'
 import Attempts from './components/Attempts.jsx'
 import Message from './components/Message.jsx'
@@ -132,20 +132,27 @@ function App() {
 
 
   return ( // what exactly display 
-    <>
 
-      <h1>Wordle Game</h1>
+    <main className="game-container">
+
+      <header className="game-header">
+        <img src={logo} alt="Wordle Game logo" className="game-logo" />
+        <h1>Wordle <span>Game</span></h1>
+      </header>
       <GameInstructions />
       <Question question={question} />
       <GuessForm onGuess={handleGuess} gameOver={gameOver} />
       <Message message={message} />
-      <Attempts remainingAttempts={remainingAttempts} />
-      <GameDuration gameOver={gameOver} GameDuration={gameDuration} />
+      <div className="game-stats">
+        <Attempts remainingAttempts={remainingAttempts} />
+        <GameDuration gameOver={gameOver} gameDuration={gameDuration} />
+      </div>
       <LatestGuess guessHistory={guessHistory} />
       <PlayAgain gameOver={gameOver} onPlayAgain={handlePlayAgain} />
       <GuessHistory guessHistory={guessHistory} />
       <GameHistory gameHistory={gameHistory} />
-    </>
+
+    </main>
   )
 }
 

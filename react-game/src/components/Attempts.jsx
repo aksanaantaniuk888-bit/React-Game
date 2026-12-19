@@ -1,6 +1,11 @@
+import { Target } from 'lucide-react'
 function Attempts(props) {
     return (
-        <p>Attempts remaining: {props.remainingAttempts}</p>
+        <div className="stat-card">
+            <Target size={24} color="var(--purple)" aria-hidden="true" />
+            <p>Attempts remaining</p>
+            <strong>{props.remainingAttempts}</strong>
+        </div>
     )
 }
 

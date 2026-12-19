@@ -1,7 +1,8 @@
 function Message(props) {
     return (
-        <p>{props.message}</p>
+        <>
+            {props.message && (<p className="game-message">{props.message}</p>)}
+        </>
     )
 }
-
 export default Message

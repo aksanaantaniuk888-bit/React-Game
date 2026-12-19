@@ -12,11 +12,11 @@ function GuessForm(props) {
     }
 
     return ( // for -> htmlFor, 
-        <form onSubmit={handleSubmit}>
+        <form className="guess-form" onSubmit={handleSubmit}>
             <label htmlFor="guess">Enter your guess:</label>
-            <input type="text" id="guess" required value={guessWord} onChange={(event) => setGuessWord(event.target.value)} disabled={props.gameOver} />
+            <input className="guess-input" placeholder="Enter a 5-letter word" type="text" id="guess" required value={guessWord} onChange={(event) => setGuessWord(event.target.value)} disabled={props.gameOver} />
 
-            <button id="submit" type="submit" disabled={props.gameOver}>Submit</button>
+            <button className="game-button submit-button" id="submit" type="submit" disabled={props.gameOver}>Submit</button>
         </form>
     )
 
